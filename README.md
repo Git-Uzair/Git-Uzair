@@ -26,74 +26,56 @@ Previously at **Futurice**, I spent nearly 3 years building the **Infraohjelmoin
 
 ## 🛠️ Tech Stack
 
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat&logo=redux&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=flat&logo=electron&logoColor=white)
-
-**Backend**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-
-**AI / ML**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
-![Azure AI](https://img.shields.io/badge/Azure_AI-0078D4?style=flat&logo=microsoft-azure&logoColor=white)
-
-**Databases & Infra**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=google-cloud&logoColor=white)
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,ts,js,react,redux,fastapi,django,nodejs&perline=8" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=electron,pytorch,postgres,redis,sqlite,docker,azure,gcp&perline=8" />
+  </a>
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🎹 Piano Genre Transfer — CycleGAN
-> *Deep learning · PyTorch · MIDI*
+### 📬 Adeu — AI Legal Email Reply Service
+> ![py](https://skillicons.dev/icons?i=py,fastapi,react,ts,gcp,azure,postgres&theme=dark&perline=7)
 
-A CycleGAN that transfers piano music between genres (classical ↔ jazz) at the symbolic level, based on the *Symbolic Music Style Transfer* paper. Trained custom Generator + Discriminator architectures with cycle-consistency loss over piano-roll representations.
+An AI-powered in-house legal operations platform built for law firms and legal departments. Automatically triages, drafts, and routes incoming emails using Gemini models, with Microsoft Graph & Gmail integration, OAuth SSO, Pub/Sub async workers, DLP guardrails, and a full CI/CD pipeline on GCP.
 
-[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat&logo=github)](https://github.com/Git-Uzair)
+`Lead Engineer` · Private Repo
 
 ---
 
-### ⚡ ez-commit — AI Git Commit Generator
-> *Python · Ollama · CLI*
+### 📄 Adeu — Native Track Changes for AI
+> ![py](https://skillicons.dev/icons?i=py,electron,sqlite,docker&theme=dark&perline=7)
 
-A Python CLI tool that reads your staged git diff and uses a local LLM (gemma3:1b via Ollama) to generate concise, conventional commit messages — so you can focus on shipping instead of writing commit prose.
+Open source tool that bridges LLMs with Microsoft Word through native `w:ins`/`w:del` XML track-changes — without breaking formatting, numbering, or layouts. Ships as an MCP server, Python SDK, CLI, and a full Electron desktop app with local AI and time tracking. Built with [Mikko Korpela](https://github.com/mkorpela).
+
+`Open Source Contributor`
 
 [![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat&logo=github)](https://github.com/Git-Uzair)
 
 ---
 
 ### 🏙️ Infraohjelmointi — City of Helsinki Infrastructure Tool
-> *Django · React · Redux · PostgreSQL · Redis · Azure DevOps*
+> ![py](https://skillicons.dev/icons?i=django,react,redux,postgres,redis,docker,azure&theme=dark&perline=7)
 
-A production-grade infrastructure project planning platform built for the City of Helsinki. Features include SAP & ProjectWise integration, financial calculations with Redis caching, Excel import pipelines, and full Azure CI/CD deployment pipelines.
+Production-grade infrastructure project planning platform built for the City of Helsinki at Futurice. Features SAP & ProjectWise integration, Redis-cached financial calculations, Excel import pipelines, and Azure CI/CD deployment. Served thousands of infrastructure project records across the city.
+
+`Open Source Contributor`
 
 ---
 
-### 📄 Adeu — Native Track Changes for AI
-> *Python · FastAPI · React · TypeScript · Electron · SQLite · Ollama*
+### 🎹 Piano Genre Transfer — CycleGAN
+> ![py](https://skillicons.dev/icons?i=py,pytorch&theme=dark&perline=7)
 
-An AI-native suite that bridges LLMs with Microsoft Word through native `w:ins`/`w:del` XML track-changes, without breaking document formatting. Ships as an MCP server, Python SDK, CLI tool, and a full Electron desktop app with local AI, time tracking, and Outlook/Teams integrations.
+A CycleGAN that transfers piano music between genres (classical ↔ jazz) at the symbolic level, based on the *Symbolic Music Style Transfer* paper. Trained custom Generator + Discriminator architectures with cycle-consistency loss over piano-roll representations.
+
+`Open Source Author`
 
 ---
 
