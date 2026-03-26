@@ -51,7 +51,7 @@ An AI-powered in-house legal operations platform built for law firms and legal d
 ---
 
 ### 📄 Adeu — Native Track Changes for AI
-> ![py](https://skillicons.dev/icons?i=py,electron,sqlite,docker&theme=dark&perline=7)
+> ![py](https://skillicons.dev/icons?i=py&theme=dark&perline=7)
 
 Open source tool that bridges LLMs with Microsoft Word through native `w:ins`/`w:del` XML track-changes — without breaking formatting, numbering, or layouts. Ships as an MCP server, Python SDK, CLI, and a full Electron desktop app with local AI and time tracking. Built with [Mikko Korpela](https://github.com/mkorpela).
 
