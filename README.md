@@ -9,6 +9,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-uzairahmd-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/uzairahmd/)
 [![GitHub](https://img.shields.io/badge/GitHub-Git--Uzair-181717?style=flat&logo=github&logoColor=white)](https://github.com/Git-Uzair)
+[![Adeu](https://img.shields.io/badge/Adeu-adeu.ai-6E40C9?style=flat&logoColor=white)](https://adeu.ai/)
 
 </div>
 
@@ -18,7 +19,7 @@
 
 I'm a Full-Stack & AI Engineer based in Helsinki, Finland, with a background spanning production-grade web systems, deep learning research, and AI-native desktop applications. I hold an MSc in Machine Learning from Tampere University and a BSc in Computer Science from GIK Institute.
 
-Currently, I'm building **Adeu** — an AI-powered legal document and time management suite with native Word track-changes support, a local LLM engine, Electron desktop app, and a FastAPI backend.
+Currently, I'm building **[Adeu](https://adeu.ai/)** — an AI-powered legal document and time management suite with native Word track-changes support, a local LLM engine, Electron desktop app, and a FastAPI backend.
 
 Previously at **Futurice**, I spent nearly 3 years building the **Infraohjelmointi** infrastructure planning platform for the City of Helsinki — a full-stack system using Django, React/Redux, PostgreSQL, Redis, and Azure DevOps CI/CD.
 
@@ -57,7 +58,7 @@ Open source tool that bridges LLMs with Microsoft Word through native `w:ins`/`w
 
 `Open Source Contributor`
 
-[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat&logo=github)](https://github.com/Git-Uzair)
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat&logo=github)](https://github.com/dealfluence/adeu)
 
 ---
 
@@ -66,7 +67,7 @@ Open source tool that bridges LLMs with Microsoft Word through native `w:ins`/`w
 
 Production-grade infrastructure project planning platform built for the City of Helsinki at Futurice. Features SAP & ProjectWise integration, Redis-cached financial calculations, Excel import pipelines, and Azure CI/CD deployment. Served thousands of infrastructure project records across the city.
 
-`Open Source Contributor`
+`Futurice Employee` · Client Project
 
 ---
 
@@ -75,7 +76,9 @@ Production-grade infrastructure project planning platform built for the City of 
 
 A CycleGAN that transfers piano music between genres (classical ↔ jazz) at the symbolic level, based on the *Symbolic Music Style Transfer* paper. Trained custom Generator + Discriminator architectures with cycle-consistency loss over piano-roll representations.
 
-`Open Source Author`
+`Personal Project`
+
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat&logo=github)](https://github.com/Git-Uzair/Piano-Genre-Transfer-CycleGan)
 
 ---
 
@@ -128,6 +131,7 @@ If you're building something interesting in AI, developer tooling, or full-stack
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/uzairahmd/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Git-Uzair)
+[![Adeu](https://img.shields.io/badge/Adeu-adeu.ai-6E40C9?style=for-the-badge&logoColor=white)](https://adeu.ai/)
 
 </div>
 
