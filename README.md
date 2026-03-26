@@ -101,9 +101,18 @@ An AI-native suite that bridges LLMs with Microsoft Word through native `w:ins`/
 
 <div align="center">
 
-![Uzair's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Git-Uzair&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true)
+<!-- Stats card + Top languages side by side -->
+<a href="https://github.com/Git-Uzair">
+  <img height="180" align="center" src="https://github-readme-stats.vercel.app/api?username=Git-Uzair&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent&rank_icon=github&show=prs_merged,prs_merged_percentage" />
+</a>
+<a href="https://github.com/Git-Uzair">
+  <img height="180" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Git-Uzair&layout=compact&langs_count=8&card_width=320&hide_border=true&theme=transparent" />
+</a>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Git-Uzair&layout=compact&theme=github_dark&hide_border=true&langs_count=8)
+<br/><br/>
+
+<!-- Streak stats -->
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Git-Uzair&hide_border=true&theme=transparent" alt="GitHub Streak" />
 
 </div>
 
